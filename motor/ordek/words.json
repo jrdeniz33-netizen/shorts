@@ -1,0 +1,746 @@
+[
+  {
+    "text": "Okyanusun",
+    "type": "word",
+    "start": 0,
+    "end": 0.56
+  },
+  {
+    "text": "ortasına",
+    "type": "word",
+    "start": 0.64,
+    "end": 1.2
+  },
+  {
+    "text": "yirmi",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.52
+  },
+  {
+    "text": "sekiz",
+    "type": "word",
+    "start": 1.6,
+    "end": 1.84
+  },
+  {
+    "text": "bin",
+    "type": "word",
+    "start": 2,
+    "end": 2.16
+  },
+  {
+    "text": "sekiz",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.56
+  },
+  {
+    "text": "yüz",
+    "type": "word",
+    "start": 2.64,
+    "end": 2.72
+  },
+  {
+    "text": "oyuncak",
+    "type": "word",
+    "start": 2.8,
+    "end": 3.2
+  },
+  {
+    "text": "döküldü",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.76
+  },
+  {
+    "text": "ve",
+    "type": "word",
+    "start": 4.08,
+    "end": 4.16
+  },
+  {
+    "text": "bilim",
+    "type": "word",
+    "start": 4.32,
+    "end": 4.48
+  },
+  {
+    "text": "insanları",
+    "type": "word",
+    "start": 4.56,
+    "end": 5.12
+  },
+  {
+    "text": "bayram",
+    "type": "word",
+    "start": 5.2,
+    "end": 5.52
+  },
+  {
+    "text": "etti!",
+    "type": "word",
+    "start": 5.6,
+    "end": 6.2
+  },
+  {
+    "text": "Yıl",
+    "type": "word",
+    "start": 6.48,
+    "end": 6.72
+  },
+  {
+    "text": "bin",
+    "type": "word",
+    "start": 6.88,
+    "end": 6.96
+  },
+  {
+    "text": "dokuz",
+    "type": "word",
+    "start": 7.04,
+    "end": 7.28
+  },
+  {
+    "text": "yüz",
+    "type": "word",
+    "start": 7.36,
+    "end": 7.52
+  },
+  {
+    "text": "doksan",
+    "type": "word",
+    "start": 7.6,
+    "end": 7.84
+  },
+  {
+    "text": "iki.",
+    "type": "word",
+    "start": 7.92,
+    "end": 8.56
+  },
+  {
+    "text": "Bir",
+    "type": "word",
+    "start": 8.6,
+    "end": 8.72
+  },
+  {
+    "text": "yük",
+    "type": "word",
+    "start": 8.8,
+    "end": 8.96
+  },
+  {
+    "text": "gemisi",
+    "type": "word",
+    "start": 9.04,
+    "end": 9.44
+  },
+  {
+    "text": "Pasifik'te",
+    "type": "word",
+    "start": 9.6,
+    "end": 10.16
+  },
+  {
+    "text": "fırtınaya",
+    "type": "word",
+    "start": 10.24,
+    "end": 10.72
+  },
+  {
+    "text": "yakalandı",
+    "type": "word",
+    "start": 10.76,
+    "end": 11.36
+  },
+  {
+    "text": "ve",
+    "type": "word",
+    "start": 11.68,
+    "end": 11.76
+  },
+  {
+    "text": "on",
+    "type": "word",
+    "start": 11.92,
+    "end": 12
+  },
+  {
+    "text": "iki",
+    "type": "word",
+    "start": 12.08,
+    "end": 12.24
+  },
+  {
+    "text": "konteyner",
+    "type": "word",
+    "start": 12.32,
+    "end": 12.8
+  },
+  {
+    "text": "denize",
+    "type": "word",
+    "start": 12.88,
+    "end": 13.2
+  },
+  {
+    "text": "uçtu.",
+    "type": "word",
+    "start": 13.28,
+    "end": 13.8
+  },
+  {
+    "text": "Biri",
+    "type": "word",
+    "start": 14,
+    "end": 14.24
+  },
+  {
+    "text": "açıldı.",
+    "type": "word",
+    "start": 14.32,
+    "end": 14.92
+  },
+  {
+    "text": "Sarı",
+    "type": "word",
+    "start": 15.12,
+    "end": 15.36
+  },
+  {
+    "text": "ördekler,",
+    "type": "word",
+    "start": 15.44,
+    "end": 16.08
+  },
+  {
+    "text": "kırmızı",
+    "type": "word",
+    "start": 16.16,
+    "end": 16.52
+  },
+  {
+    "text": "kunduzlar,",
+    "type": "word",
+    "start": 16.56,
+    "end": 17.44
+  },
+  {
+    "text": "yeşil",
+    "type": "word",
+    "start": 17.52,
+    "end": 17.76
+  },
+  {
+    "text": "kurbağalar",
+    "type": "word",
+    "start": 17.84,
+    "end": 18.4
+  },
+  {
+    "text": "suya",
+    "type": "word",
+    "start": 18.48,
+    "end": 18.72
+  },
+  {
+    "text": "saçıldı.",
+    "type": "word",
+    "start": 18.8,
+    "end": 19.28
+  },
+  {
+    "text": "Kaptan",
+    "type": "word",
+    "start": 19.68,
+    "end": 20.08
+  },
+  {
+    "text": "Nuri",
+    "type": "word",
+    "start": 20.12,
+    "end": 20.4
+  },
+  {
+    "text": "kepçeyle",
+    "type": "word",
+    "start": 20.56,
+    "end": 21.04
+  },
+  {
+    "text": "peşlerine",
+    "type": "word",
+    "start": 21.12,
+    "end": 21.6
+  },
+  {
+    "text": "düştü",
+    "type": "word",
+    "start": 21.64,
+    "end": 22.08
+  },
+  {
+    "text": "ama",
+    "type": "word",
+    "start": 22.24,
+    "end": 22.48
+  },
+  {
+    "text": "bir",
+    "type": "word",
+    "start": 22.56,
+    "end": 22.72
+  },
+  {
+    "text": "tane",
+    "type": "word",
+    "start": 22.8,
+    "end": 23.04
+  },
+  {
+    "text": "bile",
+    "type": "word",
+    "start": 23.12,
+    "end": 23.28
+  },
+  {
+    "text": "yakalayamadı.",
+    "type": "word",
+    "start": 23.32,
+    "end": 24.08
+  },
+  {
+    "text": "On",
+    "type": "word",
+    "start": 24.48,
+    "end": 24.64
+  },
+  {
+    "text": "ay",
+    "type": "word",
+    "start": 24.72,
+    "end": 24.8
+  },
+  {
+    "text": "sonra,",
+    "type": "word",
+    "start": 24.88,
+    "end": 25.52
+  },
+  {
+    "text": "üç",
+    "type": "word",
+    "start": 25.6,
+    "end": 25.72
+  },
+  {
+    "text": "bin",
+    "type": "word",
+    "start": 25.76,
+    "end": 25.84
+  },
+  {
+    "text": "iki",
+    "type": "word",
+    "start": 26,
+    "end": 26.08
+  },
+  {
+    "text": "yüz",
+    "type": "word",
+    "start": 26.16,
+    "end": 26.32
+  },
+  {
+    "text": "kilometre",
+    "type": "word",
+    "start": 26.4,
+    "end": 26.8
+  },
+  {
+    "text": "ötede,",
+    "type": "word",
+    "start": 26.88,
+    "end": 27.36
+  },
+  {
+    "text": "Alaska'da",
+    "type": "word",
+    "start": 27.68,
+    "end": 28.32
+  },
+  {
+    "text": "Nermin",
+    "type": "word",
+    "start": 28.4,
+    "end": 28.72
+  },
+  {
+    "text": "Teyze",
+    "type": "word",
+    "start": 28.8,
+    "end": 29.12
+  },
+  {
+    "text": "kumsala",
+    "type": "word",
+    "start": 29.2,
+    "end": 29.6
+  },
+  {
+    "text": "indi",
+    "type": "word",
+    "start": 29.68,
+    "end": 30
+  },
+  {
+    "text": "ve",
+    "type": "word",
+    "start": 30.32,
+    "end": 30.4
+  },
+  {
+    "text": "bir",
+    "type": "word",
+    "start": 30.48,
+    "end": 30.56
+  },
+  {
+    "text": "ördekle",
+    "type": "word",
+    "start": 30.72,
+    "end": 31.2
+  },
+  {
+    "text": "göz",
+    "type": "word",
+    "start": 31.28,
+    "end": 31.44
+  },
+  {
+    "text": "göze",
+    "type": "word",
+    "start": 31.52,
+    "end": 31.76
+  },
+  {
+    "text": "geldi.",
+    "type": "word",
+    "start": 31.8,
+    "end": 32.4
+  },
+  {
+    "text": "Peki",
+    "type": "word",
+    "start": 32.64,
+    "end": 33.04
+  },
+  {
+    "text": "oraya",
+    "type": "word",
+    "start": 33.2,
+    "end": 33.52
+  },
+  {
+    "text": "nasıl",
+    "type": "word",
+    "start": 33.6,
+    "end": 33.84
+  },
+  {
+    "text": "gittiler?",
+    "type": "word",
+    "start": 33.88,
+    "end": 34.64
+  },
+  {
+    "text": "Çünkü",
+    "type": "word",
+    "start": 34.88,
+    "end": 35.2
+  },
+  {
+    "text": "okyanus",
+    "type": "word",
+    "start": 35.32,
+    "end": 35.76
+  },
+  {
+    "text": "dev",
+    "type": "word",
+    "start": 35.84,
+    "end": 36.08
+  },
+  {
+    "text": "bir",
+    "type": "word",
+    "start": 36.16,
+    "end": 36.32
+  },
+  {
+    "text": "küvet",
+    "type": "word",
+    "start": 36.4,
+    "end": 36.72
+  },
+  {
+    "text": "gibi",
+    "type": "word",
+    "start": 36.8,
+    "end": 36.96
+  },
+  {
+    "text": "döner.",
+    "type": "word",
+    "start": 37,
+    "end": 37.56
+  },
+  {
+    "text": "Rüzgar",
+    "type": "word",
+    "start": 37.76,
+    "end": 38.16
+  },
+  {
+    "text": "suyu",
+    "type": "word",
+    "start": 38.24,
+    "end": 38.48
+  },
+  {
+    "text": "iter,",
+    "type": "word",
+    "start": 38.56,
+    "end": 39.2
+  },
+  {
+    "text": "Dünya'nın",
+    "type": "word",
+    "start": 39.28,
+    "end": 39.76
+  },
+  {
+    "text": "dönüşü",
+    "type": "word",
+    "start": 39.84,
+    "end": 40.16
+  },
+  {
+    "text": "yolunu",
+    "type": "word",
+    "start": 40.2,
+    "end": 40.48
+  },
+  {
+    "text": "büker",
+    "type": "word",
+    "start": 40.56,
+    "end": 40.96
+  },
+  {
+    "text": "ve",
+    "type": "word",
+    "start": 41.28,
+    "end": 41.36
+  },
+  {
+    "text": "su",
+    "type": "word",
+    "start": 41.52,
+    "end": 41.68
+  },
+  {
+    "text": "dev",
+    "type": "word",
+    "start": 41.92,
+    "end": 42.16
+  },
+  {
+    "text": "bir",
+    "type": "word",
+    "start": 42.24,
+    "end": 42.32
+  },
+  {
+    "text": "halka",
+    "type": "word",
+    "start": 42.4,
+    "end": 42.72
+  },
+  {
+    "text": "çizer.",
+    "type": "word",
+    "start": 42.8,
+    "end": 43.44
+  },
+  {
+    "text": "Bu",
+    "type": "word",
+    "start": 43.68,
+    "end": 43.76
+  },
+  {
+    "text": "turu",
+    "type": "word",
+    "start": 43.84,
+    "end": 44.16
+  },
+  {
+    "text": "yaklaşık",
+    "type": "word",
+    "start": 44.24,
+    "end": 44.8
+  },
+  {
+    "text": "üç",
+    "type": "word",
+    "start": 44.88,
+    "end": 45.08
+  },
+  {
+    "text": "yılda",
+    "type": "word",
+    "start": 45.12,
+    "end": 45.36
+  },
+  {
+    "text": "atarlar.",
+    "type": "word",
+    "start": 45.52,
+    "end": 46.16
+  },
+  {
+    "text": "Bilim",
+    "type": "word",
+    "start": 46.4,
+    "end": 46.56
+  },
+  {
+    "text": "insanları",
+    "type": "word",
+    "start": 46.64,
+    "end": 47.12
+  },
+  {
+    "text": "da",
+    "type": "word",
+    "start": 47.2,
+    "end": 47.36
+  },
+  {
+    "text": "akıntı",
+    "type": "word",
+    "start": 47.44,
+    "end": 47.84
+  },
+  {
+    "text": "hesaplarını",
+    "type": "word",
+    "start": 47.92,
+    "end": 48.48
+  },
+  {
+    "text": "ördeklerle",
+    "type": "word",
+    "start": 48.56,
+    "end": 49.2
+  },
+  {
+    "text": "sınadı.",
+    "type": "word",
+    "start": 49.24,
+    "end": 49.8
+  },
+  {
+    "text": "Bazıları",
+    "type": "word",
+    "start": 50,
+    "end": 50.56
+  },
+  {
+    "text": "kuzeye",
+    "type": "word",
+    "start": 50.6,
+    "end": 50.96
+  },
+  {
+    "text": "kaçıp",
+    "type": "word",
+    "start": 51.04,
+    "end": 51.28
+  },
+  {
+    "text": "buzda",
+    "type": "word",
+    "start": 51.36,
+    "end": 51.68
+  },
+  {
+    "text": "dondu.",
+    "type": "word",
+    "start": 51.8,
+    "end": 52.48
+  },
+  {
+    "text": "Yani",
+    "type": "word",
+    "start": 52.56,
+    "end": 52.88
+  },
+  {
+    "text": "küvetteki",
+    "type": "word",
+    "start": 53.04,
+    "end": 53.52
+  },
+  {
+    "text": "ördeğine",
+    "type": "word",
+    "start": 53.6,
+    "end": 54.08
+  },
+  {
+    "text": "iyi",
+    "type": "word",
+    "start": 54.12,
+    "end": 54.24
+  },
+  {
+    "text": "davran,",
+    "type": "word",
+    "start": 54.28,
+    "end": 54.96
+  },
+  {
+    "text": "belki",
+    "type": "word",
+    "start": 55.04,
+    "end": 55.44
+  },
+  {
+    "text": "senden",
+    "type": "word",
+    "start": 55.6,
+    "end": 56
+  },
+  {
+    "text": "çok",
+    "type": "word",
+    "start": 56.04,
+    "end": 56.16
+  },
+  {
+    "text": "deniz",
+    "type": "word",
+    "start": 56.24,
+    "end": 56.48
+  },
+  {
+    "text": "görmüştür.",
+    "type": "word",
+    "start": 56.56,
+    "end": 57.44
+  }
+]
