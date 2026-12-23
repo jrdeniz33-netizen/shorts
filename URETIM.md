@@ -12,11 +12,18 @@ Her calisma BIR video yapar, YouTube'a gizli yukler ve bir sonraki bos 07:00'ye 
 - Siradan bir seyin arkasindaki sasirtici, dogrulanabilir gercek. `yapilmis_konular` ve takvimdekilerle ayni ya da benzer olmasin; yer, kahraman, felaket ve renkler son videolardan farkli olsun.
 - Her sayi ve iddiayi web'de en az iki kaynakla dogrula. Dogrulanamayani yazma. Mini hikaye kurgu olabilir ama aciklamada "kurgudur" de.
 - Gercek yasayan kisi, marka, bayrak, telifli karakter, siyaset, siddet, tehlikeli deneme ve cocuklar icin uygunsuz konu yok.
-- 850-950 harf, kisa cumleler: 0-3 sn kanca, ~%40'ta "Peki neden?", tek kavram + tek benzetme, son cumle bastaki sakaya doner. Sayilari YAZIYLA yaz.
+- Uzunluk bolum 3'te, kisa cumleler: 0-3 sn kanca, ~%40'ta "Peki neden?", tek kavram + tek benzetme, son cumle bastaki sakaya doner. Sayilari YAZIYLA yaz.
 
-## 3. Ses (bedava, sinirsiz)
-- `python3 ../ses.py metin.txt 6 0.98` -> `v.wav`, `words.json`. sid 6 = secili anlatici. Sure 52-60 sn olmali; metni ya da hizi ayarla.
-- ElevenLabs KULLANMA, kredisi kullanicinin.
+## 3. Ses (metni yazmadan ONCE hangisi oldugunu sec)
+**A) Adam (ElevenLabs), ilk tercih.** Uc sart birlikte saglanmali: ElevenLabs baglantisi var; `account_get_usage` kalan kredi (character_limit - character_count) en az 1500; `curl -sS -o /dev/null -m 15 https://elevenlabsusercontent.com/` baglanabiliyor (403 tunnel hatasi yok).
+- Metin 750-820 harf (yaklasik 55-60 sn eder), tek paragraf.
+- `creative_generate_speech`: voice_id `RXCCWbOxP7Hisa63Xsv5`, model `eleven_v4`, generations_count 1. Calisma basina YALNIZ BIR uretim; hata ya da belirsizlikte ikinci kez uretme, once `creative_get_flow_run_status` ile bak.
+- `creative_get_flow_run_status` (`_save_result_to_file: true`) sonucu: `media[0].words` -> `words.json`, `download_url` -> `curl -o a.mp3`, sonra `ffmpeg -i a.mp3 -ac 1 -ar 44100 -sample_fmt s16 v.wav`.
+- Ust paket alma, kredi satin alma, baska ucretli arac kullanma.
+
+**B) Bedava ses, yedek.** Sartlardan biri saglanmazsa ya da Adam calismazsa: `python3 ../ses.py metin.txt 6 0.98` -> `v.wav`, `words.json`. Metin 850-950 harf, sure 52-60 sn. Yedege neden gectigini kullaniciya tek cumleyle yaz.
+
+Sahneleri `words.json` zamanlarina gore kur, konusmayi kesip kaydirma.
 
 ## 4. Goruntu
 - `motor/trafik/` calisan tam ornektir: `cars.js` (parlak araclar), `people.js` (`human()` iskeleti ve GUY kiyafetleri), `base.js` (box/cyl/sph/sign), `post.js` (bloom/renk), `m2.js` (zaman cizgisi, oyuncular, kamera, isik, altyazi, setFrame), `w2.js` (dunya). `mara/` kosu yolu/kirsal, `oyun/` ic mekan ornegidir. `trafik/build.py` bunlari `../mara`, `../oyun`, `../kopru`dan toplar, klasorleri yan yana tut.
@@ -39,5 +46,5 @@ Her calisma BIR video yapar, YouTube'a gizli yukler ve bir sonraki bos 07:00'ye 
 - `bash motor/yayinla.sh video.mp4 kisa_ad` -> LINK satiri (durum 200 olmali; `yayin` dalini sifirlar).
 - Windsor YouTube baglantisi, `upload_video`: privacy_status `private`, `publish_at` = secilen gun `T07:00:00+03:00`, category_id `27`, made_for_kids `false`. Bir kez cagir; hata belirsizse once kanaldaki videolari kontrol et, ikinci kez yukleme.
 - Baslik: merak sorusu + 1 emoji + ` #trending #youtubeshorts` (en cok 100 harf).
-- Aciklama: 1-2 satir ozet, emojili 3-4 gercek, "Yorumlara yaz 👇", "Daha fazla video için abone ol! 🔔", kurgu notu, "🎙️ Seslendirme: yapay zeka", hashtagler. Turkce harfler dogru olsun.
+- Aciklama: 1-2 satir ozet, emojili 3-4 gercek, "Yorumlara yaz 👇", "Daha fazla video için abone ol! 🔔", kurgu notu, "🎙️ Seslendirme: ElevenLabs (yapay zeka)" ya da yedek seste "🎙️ Seslendirme: yapay zeka", hashtagler. Turkce harfler dogru olsun.
 - `takvim.json`a ekle, yeni `motor/<konu>/` kaynaklarini commit et, `main`e push et. Baska dosyaya, videoya ya da ayara dokunma.
