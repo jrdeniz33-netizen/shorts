@@ -1,0 +1,7 @@
+const wm=(c=0xffffff)=>std(c,{map:woodT});const wood=wm(),woodD=wm(0xb08a68),woodW=wm(0xfff4e2);
+const box=(w,h,d,m,x,y,z,p=scene)=>{const b=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);b.position.set(x,y,z);b.castShadow=b.receiveShadow=true;p.add(b);return b};
+const cyl=(a,b,h,m,x,y,z,p=scene,n=22)=>{const q=new THREE.Mesh(new THREE.CylinderGeometry(a,b,h,n),m);q.position.set(x,y,z);q.castShadow=q.receiveShadow=true;p.add(q);return q};
+const sph=(r,m,x,y,z,p=scene)=>{const q=new THREE.Mesh(new THREE.SphereGeometry(r,28,20),m);q.position.set(x,y,z);q.castShadow=q.receiveShadow=true;p.add(q);return q};
+function sign(txt,w,h,o={}){const g=new THREE.Group(),L=txt.split('|');const t=cv(640,round(640*h/w),(c,a,b)=>{c.fillStyle=o.bg||'#f6efd9';c.fillRect(0,0,a,b);const q0=min(18,b*.07);c.lineWidth=q0;c.strokeStyle=o.bd||'#8a2f24';c.strokeRect(q0,q0,a-2*q0,b-2*q0);c.textAlign='center';c.textBaseline='middle';let s=b/L.length*(L.length>1?.7:.6);c.font=`${s}px "Archivo Black"`;for(const l of L){const q=c.measureText(l).width;if(q>a-90)s=min(s,s*(a-90)/q)}c.font=`${s}px "Archivo Black"`;L.forEach((l,i)=>{c.fillStyle=i%2?(o.c2||'#2a1c14'):(o.c||'#8a2f24');c.fillText(l,a/2,b/2+(i-(L.length-1)/2)*s*1.12+3)})});
+ const m=o.dk||woodD;const b=new THREE.Mesh(new THREE.BoxGeometry(w,h,.07),[m,m,m,m,std(0xffffff,{map:t,emissive:o.em?0xffffff:0,emissiveMap:o.em?t:null,emissiveIntensity:o.em||0}),m]);b.castShadow=true;g.add(b);(o.p||scene).add(g);return g}
+const put3=(o,x,y,z,ry=0)=>{o.position.set(x,y,z);o.rotation.y=ry;return o};
