@@ -1,3 +1,52 @@
-{"videolar":[{"yayin":"2026-12-24T07:00:00+03:00","konu":"hayalet trafik (22 araba deneyi)","kahraman":"taksici Cemal","yer":"cevre yolu, gunduz","video_id":"oodYWUvGHZU","baslik":"Kaza yoksa bu trafik neden var?"}],
-"bekleyen":[{"hedef_yayin": "2026-12-25T07:00:00+03:00", "konu": "denize dokulen 28.800 banyo oyuncagi (1992, akintilar)", "kahraman": "Kaptan Nuri, Nermin Teyze", "yer": "Pasifik, Alaska, dev kuvet", "video_id": null, "baslik": "Okyanusa dökülen 28.800 oyuncak nereye gitti?", "durum": "YUKLENMEDI: Windsor gunde 1 yukleme siniri (24 Aralik 02:22). Video kullaniciya gonderildi, elle yuklemis olabilir."}],
-"yapilmis_konular":["Galata Kulesi'nden ucan adam (Hezarfen)","Lagari Hasan roket","yuruyerek yikilan kopru (rezonans)","1904 St. Louis maratonu","ilk video oyunu (Tennis for Two)","cekirdek 5 sn yok olsa","dinozorlar geri gelse","herkes super guc kazansa","2. Dunya Savasi'nda uzaylilar","tarihin donum noktalari","sehirde kaiju","proteinler yok olsa","Dunya 1 sn donmese","tatli su biterse","oyunlar yok olsa","yercekimi 10 sn kapansa","Ay yok olsa","Ay Dunya'ya dusse","insanlar yok olsa","herkes 10 kat buyuse","dev asteroit","Yellowstone","kara delik","Antarktika erise","dev gunes firtinasi","uzayda sifon","lunapark treni dongusu","agaca carpan arabalar (hedefe kilitlenme)","denize dokulen banyo oyuncaklari (okyanus akintisi)"]}
+{
+ "videolar": [
+  {
+   "yayin": "2026-12-24T07:00:00+03:00",
+   "konu": "hayalet trafik (22 araba deneyi)",
+   "kahraman": "taksici Cemal",
+   "yer": "cevre yolu, gunduz",
+   "video_id": "oodYWUvGHZU",
+   "baslik": "Kaza yoksa bu trafik neden var?"
+  },
+  {
+   "yayin": "2026-12-25T07:00:00+03:00",
+   "konu": "denize dokulen 28.800 banyo oyuncagi (1992, akintilar)",
+   "kahraman": "Kaptan Nuri, Nermin Teyze",
+   "yer": "Pasifik, Alaska, dev kuvet",
+   "video_id": "ryWZoMCshOY",
+   "baslik": "Okyanusa dökülen 28.800 oyuncak nereye gitti?"
+  }
+ ],
+ "bekleyen": [],
+ "yapilmis_konular": [
+  "Galata Kulesi'nden ucan adam (Hezarfen)",
+  "Lagari Hasan roket",
+  "yuruyerek yikilan kopru (rezonans)",
+  "1904 St. Louis maratonu",
+  "ilk video oyunu (Tennis for Two)",
+  "cekirdek 5 sn yok olsa",
+  "dinozorlar geri gelse",
+  "herkes super guc kazansa",
+  "2. Dunya Savasi'nda uzaylilar",
+  "tarihin donum noktalari",
+  "sehirde kaiju",
+  "proteinler yok olsa",
+  "Dunya 1 sn donmese",
+  "tatli su biterse",
+  "oyunlar yok olsa",
+  "yercekimi 10 sn kapansa",
+  "Ay yok olsa",
+  "Ay Dunya'ya dusse",
+  "insanlar yok olsa",
+  "herkes 10 kat buyuse",
+  "dev asteroit",
+  "Yellowstone",
+  "kara delik",
+  "Antarktika erise",
+  "dev gunes firtinasi",
+  "uzayda sifon",
+  "lunapark treni dongusu",
+  "agaca carpan arabalar (hedefe kilitlenme)",
+  "denize dokulen banyo oyuncaklari (okyanus akintisi)"
+ ]
+}
