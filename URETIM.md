@@ -5,7 +5,7 @@ Her calisma BIR video yapar, YouTube'a gizli yukler ve bir sonraki bos 07:00'ye 
 ## 1. Hazirlik
 - `git clone`, sonra `motor/` icinde calis. `takvim.json`: planli videolar ve yapilmis konular.
 - Yayin gunu = simdiden en az 90 dk sonraki, takvimde bos olan ilk 07:00. Onumuzdeki iki 07:00 da doluysa video yapma, bitir.
-- Uslup: `tek-cekim-shorts` yetenegi (varsa yukle). Asagidaki kurallar ondan onceliklidir.
+- Uslup: `kiris-skill` ya da eski adiyla `tek-cekim-shorts` yetenegi (hangisi varsa yukle). Asagidaki kurallar ondan onceliklidir.
 - Yazi tipi: `mkdir -p ~/.fonts && cp motor/lib/ArchivoBlack-Regular.ttf ~/.fonts/ && fc-cache -f`.
 
 ## 2. Konu ve metin
