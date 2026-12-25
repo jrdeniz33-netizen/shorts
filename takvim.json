@@ -17,28 +17,25 @@
    "baslik": "Okyanusa dökülen 28.800 oyuncak nereye gitti?"
   },
   {
-   "yayin": "2026-12-26T07:00:00+03:00",
+   "yayin": "2026-12-25T18:02:00+03:00",
    "konu": "Turkiye'deki 922 ilcenin adi yok oldu, izleyiciler yeni ad veriyor",
    "kahraman": "Haritaci Nazmi Bey, harf Ğ",
    "yer": "harita salonu",
    "video_id": "HOy2zFGCLrs",
    "baslik": "922 ilçenin adı yok oldu! Yenisini sen koy 😱",
    "yukleme": "2026-12-25T11:07:00+03:00"
-  }
- ],
- "bekleyen": [
+  },
   {
-   "yayin": "2026-12-27T07:00:00+03:00",
+   "yayin": "2026-12-26T07:00:00+03:00",
    "konu": "sarki soyleyen kum tepeleri (tanelerin ayni ritmi yakalamasi)",
    "kahraman": "Kampci Hilmi, deve Pamuk, Bufeci Saziye",
    "yer": "col, gece kampi, tribun, koro sahnesi",
-   "durum": "video hazir ve kontrol edildi, YouTube'a YUKLENMEDI (Windsor gunluk yukleme siniri; hata mesajina gore sayac Pasifik gece yarisi = Turkiye 11:00'de sifirlanir)",
-   "video_url": "https://raw.githubusercontent.com/jrdeniz33-netizen/shorts/3a7325f7b0d7c7a194b80ff4adb2a15563de1912/kumul.mp4",
-   "baslik": "Bu kum tepesi neden şarkı söylüyor? 🎶 #trending #youtubeshorts",
-   "aciklama": "Bazı kum tepeleri gerçekten şarkı söyler! Kampçı Hilmi ve devesi Pamuk bunu en zor yoldan öğreniyor.\n\n🔊 Ses 105 desibele çıkabilir ve 10 kilometre öteden duyulabilir.\n⏱️ Bazen dakikalarca sürer.\n🏜️ Kum kayarken taneler aynı ritmi yakalar, tepenin yüzeyi dev bir hoparlör gibi titrer.\n💧 Kumun kupkuru olması gerekir; ince kum daha tiz, iri kum daha kalın ses çıkarır.\n\nSen böyle bir tepenin yanında uyuyabilir miydin? Yorumlara yaz 👇\nDaha fazla video için abone ol! 🔔\n\nNot: Hilmi, Pamuk ve hikâye kurgudur; şarkı söyleyen kumullar gerçektir. Bilim insanları sesin ayrıntılarını hâlâ araştırıyor.\n🎙️ Seslendirme: ElevenLabs (yapay zeka)\n\n#shorts #bilim #çöl #ilginçbilgiler #kum #merak",
-   "not": "Kullanicinin SON karari (25 Aralik 09:46, acik sohbet): 27 Aralik bu video, 28 Aralik ilce 2. Acik sohbet 26 Aralik 12:10 (TR) civari yukleyecek. 26 Aralik 01:43 calismasi dokunmasin (yukleme hakki dolu), yeni video da yapmasin. 27 Aralik 01:43 calismasinda hala yuklenmemisse yukle."
+   "video_id": "",
+   "baslik": "Bu kum tepesi neden şarkı söylüyor?",
+   "yukleme": "Metricool ile planlandi (gonderi 485997213), Windsor'dan TEKRAR YUKLEME"
   }
  ],
+ "bekleyen": [],
  "yapilmis_konular": [
   "Galata Kulesi'nden ucan adam (Hezarfen)",
   "Lagari Hasan roket",
@@ -77,5 +74,6 @@
    "konu": "ilce adlari 2: yorumlardan secilen yeni adlar haritada",
    "durum": "Kullanicinin acik sohbeti 27 Aralik 11:12 (TR) sonrasinda yapip yukleyecek. GECE GOREVI bu gunu dolu saysin."
   }
- ]
+ ],
+ "not": "25 Aralik 23:50: 27 Aralik 07:00 BOS. 26 Aralik 01:43 calismasi 27 Aralik icin yeni video yapsin; Windsor hakki 26 Aralik 11:00'de (TR) acildigi icin YUKLEMEYI DENEMESIN, videoyu 'bekleyen' listesine video_url, baslik, aciklama ile koysun. Acik sohbet 26 Aralik 12:10 civari yukler. 28 Aralik ilce 2 (ayrilan) dolu."
 }
