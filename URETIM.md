@@ -44,7 +44,9 @@ Sahneleri `words.json` zamanlarina gore kur, konusmayi kesip kaydirma.
 
 ## 7. Yayin
 - `bash motor/yayinla.sh video.mp4 kisa_ad` -> LINK satiri (durum 200 olmali; `yayin` dalini sifirlar).
-- Windsor ucretsiz plani UTC gunu basina 1 yukleme veriyor (gun Istanbul saatiyle 03:00'te degisir). Saat 03:00-03:05'ten once ise yuklemeyi 03:05'e kadar beklet (on planda `sleep`, en fazla 9 dk'lik parcalar), sonra yukle. Sinir hatasi alirsan videoyu gonder ve `bekleyen`e yaz. `bekleyen`de yuklenmemis video varsa ve hedef gunu bossa, yenisini yapmadan once onu yukle ve bitir.
+- YUKLEME HAKKI: Windsor ucretsiz plani Pasifik gunu basina 1 yukleme veriyor; sayac Turkiye saatiyle 11:00'de (yazin 10:00) sifirlanir. Takvimde son sayac gununde yapilmis bir yukleme varsa (`yukleme` alani) yuklemeyi deneme, bekleyerek de zaman harcama.
+- `bekleyen`de yuklenmemis video varsa ONCE ona bak: hak varsa hedef 07:00'sine planlayip yukle, takvime isle ve calismayi bitir (yeni video yapma). Hak yoksa yeni video ve yeni ses uretmeden kisa bir notla bitir. "GECE GOREVI DOKUNMASIN" yazan kayitlari atla. `ayrilan` gunler dolu sayilir.
+- Basarili her yuklemede takvim kaydina `yukleme` (TR saati, ISO) yaz. Bekleyen baska video varken `yayinla.sh`ye ucuncu parametre olarak farkli bir dal adi ver ki onun linki silinmesin.
 - Windsor YouTube baglantisi, `upload_video`: privacy_status `private`, `publish_at` = secilen gun `T07:00:00+03:00`, category_id `27`, made_for_kids `false`. Bir kez cagir; hata belirsizse once kanaldaki videolari kontrol et, ikinci kez yukleme.
 - Baslik: merak sorusu + 1 emoji + ` #trending #youtubeshorts` (en cok 100 harf).
 - Aciklama: 1-2 satir ozet, emojili 3-4 gercek, "Yorumlara yaz 👇", "Daha fazla video için abone ol! 🔔", kurgu notu, "🎙️ Seslendirme: ElevenLabs (yapay zeka)" ya da yedek seste "🎙️ Seslendirme: yapay zeka", hashtagler. Turkce harfler dogru olsun.

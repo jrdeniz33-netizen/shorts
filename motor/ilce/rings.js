@@ -1,0 +1,3 @@
+const RGS=[],RGM=[];for(let i=0;i<16;i++){const m=new THREE.Mesh(new THREE.TorusGeometry(1,.05,8,56),new THREE.MeshBasicMaterial({transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,fog:false,toneMapped:false}));m.visible=false;m.renderOrder=6;scene.add(m);RGM.push(m)}
+const ring=(t0,p,n,r0,r1,l,c=0x5cf0ff)=>RGS.push({t0,p,n:V(...n).normalize(),r0,r1,l,c});
+function rings(t){let k=0;for(const q of RGS){const u=(t-q.t0)/q.l;if(u<0||u>1||k>=RGM.length)continue;const m=RGM[k++];m.visible=true;m.position.set(...q.p);m.quaternion.setFromUnitVectors(V(0,0,1),q.n);const r=mix(q.r0,q.r1,1-(1-u)*(1-u));m.scale.set(r,r,r);m.material.color.set(q.c).multiplyScalar(1.3*(1-u))}for(;k<RGM.length;k++)RGM[k].visible=false}
