@@ -51,3 +51,7 @@ Sahneleri `words.json` zamanlarina gore kur, konusmayi kesip kaydirma.
 - Baslik: merak sorusu + 1 emoji + ` #trending #youtubeshorts` (en cok 100 harf).
 - Aciklama: 1-2 satir ozet, emojili 3-4 gercek, "Yorumlara yaz 👇", "Daha fazla video için abone ol! 🔔", kurgu notu, "🎙️ Seslendirme: ElevenLabs (yapay zeka)" ya da yedek seste "🎙️ Seslendirme: yapay zeka", hashtagler. Turkce harfler dogru olsun.
 - `takvim.json`a ekle, yeni `motor/<konu>/` kaynaklarini commit et, `main`e push et. Baska dosyaya, videoya ya da ayara dokunma.
+
+## Instagram ve YouTube ayrimi (kullanici karari, 25 Aralik 2026)
+- Instagram (deniz.kiri): izleyicinin katildigi videolar ("siz soyleyin, biz yapalim", yorumlardan secilenler). Metricool ile paylasilir, ayda en cok 20 gonderi. Gece gorevi Instagram'a dokunmaz.
+- YouTube (DenizKiri): normal bilim/hikaye Shorts videolari.
