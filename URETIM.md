@@ -55,3 +55,8 @@ Sahneleri `words.json` zamanlarina gore kur, konusmayi kesip kaydirma.
 ## Instagram ve YouTube ayrimi (kullanici karari, 25 Aralik 2026)
 - Instagram (deniz.kiri): izleyicinin katildigi videolar ("siz soyleyin, biz yapalim", yorumlardan secilenler). Metricool ile paylasilir, ayda en cok 20 gonderi. Gece gorevi Instagram'a dokunmaz.
 - YouTube (DenizKiri): normal bilim/hikaye Shorts videolari.
+
+## YUKLEME DEGISTI (kullanici karari, 26 Aralik 2026) - yukaridaki Windsor yukleme adimlarinin yerine gecer
+- Windsor artik Instagram'a bagli. YouTube, Metricool'dan yukleniyor (blogId 9256702, ucretsiz pakette ayda en cok 20 gonderi).
+- Gece gorevinde Metricool YOKSA: yuklemeyi hic deneme. Videoyu motor/yayinla.sh ile (ayri dalda) linke koy, takvim.json 'bekleyen' listesine yayin, konu, kahraman, yer, baslik, aciklama, etiketler, video_url ile yaz, push et. Kullanicinin acik sohbeti Metricool'dan planlar.
+- Gece gorevi Instagram'a hicbir sey paylasmaz, yorum yazmaz.
