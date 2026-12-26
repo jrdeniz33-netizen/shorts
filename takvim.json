@@ -44,7 +44,25 @@
    "yukleme": "2026-12-26T12:15:00+03:00"
   }
  ],
- "bekleyen": [],
+ "bekleyen": [
+  {
+   "yayin": "2026-12-28T07:00:00+03:00",
+   "konu": "Pisa Kulesi'ni egen yumusak topragin onu depremden korumasi (zemin-yapi etkilesimi, rezonans)",
+   "kahraman": "Beppe Usta, rakibi Dino, yer altindaki Deprem",
+   "yer": "Toskana ovasi, egri mermer kule, tugla kule, salincak, zemin kesiti",
+   "baslik": "Pisa Kulesi depremlerde neden yıkılmıyor? 🍕 #trending #youtubeshorts",
+   "aciklama": "Pisa Kulesi'ni yamultan yumuşak toprak, onu depremlerden de koruyor! 🤯 Peki bu nasıl oluyor?\n\n🏗️ Yapımına 1173'te başlandı, yaklaşık beş yıl sonra eğilmeye başladı.\n🍌 Eğimi düzeltmek için üst katların bir yanı daha uzun yapıldı, kule hafif muz gibi kıvrıldı.\n🌍 1280'den beri bölgedeki en az dört güçlü depremi atlattı.\n🎵 Sır: uzun ve sert kule ile yumuşak zemin birleşince sallanma ritmi değişiyor, kule deprem sarsıntısıyla rezonansa girmiyor.\n\nSen o kulenin tepesine çıkar mıydın? Yorumlara yaz 👇\nDaha fazla video için abone ol! 🔔\n\nNot: Beppe, Dino, Dino'nun kulesi ve pizzacı kurgudur; eğim ve hareketler abartılmıştır. Yumuşak zemin her bina için iyi değildir, çoğu yapıda deprem riskini artırabilir.\n🎙️ Seslendirme: ElevenLabs (yapay zeka)\n\n#shorts #bilim #pisakulesi #deprem #mühendislik #ilginçbilgiler #merak",
+   "etiketler": [
+    "shorts",
+    "pisa kulesi",
+    "deprem",
+    "bilim",
+    "mühendislik",
+    "ilginç bilgiler"
+   ],
+   "video_url": "https://raw.githubusercontent.com/jrdeniz33-netizen/shorts/2b0e0f862f5f9c0393250725988751a97d718981/pisa.mp4"
+  }
+ ],
  "yapilmis_konular": [
   "Galata Kulesi'nden ucan adam (Hezarfen)",
   "Lagari Hasan roket",
@@ -76,8 +94,9 @@
   "agaca carpan arabalar (hedefe kilitlenme)",
   "denize dokulen banyo oyuncaklari (okyanus akintisi)",
   "sarki soyleyen kum tepeleri",
-  "vombatin kup kakasi"
+  "vombatin kup kakasi",
+  "Pisa Kulesi ve deprem (zemin-yapi etkilesimi)"
  ],
  "ayrilan": [],
- "not": "26 Aralik 13:00: vombat 27 Aralik 07:00 yuklu. 28 Aralik 07:00 BOS: 27 Aralik 01:43 calismasi NORMAL bilim videosu yapsin (ilce 2 YouTube'da yapilmayacak), yuklemeden 'bekleyen'e koysun (URETIM.md son bolum)."
+ "not": "27 Aralik 02:20: Pisa Kulesi videosu hazir, 28 Aralik 07:00 icin 'bekleyen'de, YouTube'a YUKLENMEDI; acik sohbet Metricool'dan planlayacak (dal: yayin-pisa)."
 }
