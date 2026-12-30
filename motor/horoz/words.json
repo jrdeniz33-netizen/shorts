@@ -1,0 +1,674 @@
+[
+  {
+    "text": "Horoz",
+    "type": "word",
+    "start": 0,
+    "end": 0.4
+  },
+  {
+    "text": "öterken",
+    "type": "word",
+    "start": 0.44,
+    "end": 0.96
+  },
+  {
+    "text": "kendi",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.28
+  },
+  {
+    "text": "kulaklarını",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.92
+  },
+  {
+    "text": "tıkıyor!",
+    "type": "word",
+    "start": 2,
+    "end": 2.48
+  },
+  {
+    "text": "Hem",
+    "type": "word",
+    "start": 2.72,
+    "end": 2.88
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 2.96,
+    "end": 3.04
+  },
+  {
+    "text": "hiç",
+    "type": "word",
+    "start": 3.12,
+    "end": 3.36
+  },
+  {
+    "text": "eli",
+    "type": "word",
+    "start": 3.48,
+    "end": 3.6
+  },
+  {
+    "text": "olmadan.",
+    "type": "word",
+    "start": 3.68,
+    "end": 4.16
+  },
+  {
+    "text": "Yılın",
+    "type": "word",
+    "start": 4.72,
+    "end": 5.04
+  },
+  {
+    "text": "ilk",
+    "type": "word",
+    "start": 5.12,
+    "end": 5.28
+  },
+  {
+    "text": "sabahı,",
+    "type": "word",
+    "start": 5.36,
+    "end": 5.96
+  },
+  {
+    "text": "bütün",
+    "type": "word",
+    "start": 6.16,
+    "end": 6.48
+  },
+  {
+    "text": "köy",
+    "type": "word",
+    "start": 6.56,
+    "end": 6.8
+  },
+  {
+    "text": "uyuyor.",
+    "type": "word",
+    "start": 6.88,
+    "end": 7.36
+  },
+  {
+    "text": "Ama",
+    "type": "word",
+    "start": 7.76,
+    "end": 8
+  },
+  {
+    "text": "horoz",
+    "type": "word",
+    "start": 8.12,
+    "end": 8.48
+  },
+  {
+    "text": "Haydar",
+    "type": "word",
+    "start": 8.56,
+    "end": 8.96
+  },
+  {
+    "text": "damın",
+    "type": "word",
+    "start": 9.04,
+    "end": 9.2
+  },
+  {
+    "text": "tepesine",
+    "type": "word",
+    "start": 9.28,
+    "end": 9.68
+  },
+  {
+    "text": "çıkıyor",
+    "type": "word",
+    "start": 9.76,
+    "end": 10.16
+  },
+  {
+    "text": "ve",
+    "type": "word",
+    "start": 10.48,
+    "end": 10.56
+  },
+  {
+    "text": "motorlu",
+    "type": "word",
+    "start": 10.64,
+    "end": 11.12
+  },
+  {
+    "text": "testere",
+    "type": "word",
+    "start": 11.2,
+    "end": 11.6
+  },
+  {
+    "text": "gibi",
+    "type": "word",
+    "start": 11.68,
+    "end": 11.84
+  },
+  {
+    "text": "bağırıyor!",
+    "type": "word",
+    "start": 11.92,
+    "end": 12.48
+  },
+  {
+    "text": "Muhtar",
+    "type": "word",
+    "start": 12.88,
+    "end": 13.28
+  },
+  {
+    "text": "Şükrü",
+    "type": "word",
+    "start": 13.32,
+    "end": 13.68
+  },
+  {
+    "text": "yataktan",
+    "type": "word",
+    "start": 13.76,
+    "end": 14.24
+  },
+  {
+    "text": "tavana",
+    "type": "word",
+    "start": 14.32,
+    "end": 14.64
+  },
+  {
+    "text": "kadar",
+    "type": "word",
+    "start": 14.72,
+    "end": 14.96
+  },
+  {
+    "text": "fırlıyor.",
+    "type": "word",
+    "start": 15.04,
+    "end": 15.6
+  },
+  {
+    "text": "Derken",
+    "type": "word",
+    "start": 15.92,
+    "end": 16.4
+  },
+  {
+    "text": "karşı",
+    "type": "word",
+    "start": 16.56,
+    "end": 16.88
+  },
+  {
+    "text": "dama",
+    "type": "word",
+    "start": 16.92,
+    "end": 17.12
+  },
+  {
+    "text": "rakip",
+    "type": "word",
+    "start": 17.16,
+    "end": 17.44
+  },
+  {
+    "text": "çıkıyor:",
+    "type": "word",
+    "start": 17.52,
+    "end": 18.24
+  },
+  {
+    "text": "Horoz",
+    "type": "word",
+    "start": 18.36,
+    "end": 18.64
+  },
+  {
+    "text": "Rıza!",
+    "type": "word",
+    "start": 18.72,
+    "end": 19.12
+  },
+  {
+    "text": "O",
+    "type": "word",
+    "start": 19.52,
+    "end": 19.6
+  },
+  {
+    "text": "bağırdıkça,",
+    "type": "word",
+    "start": 19.68,
+    "end": 20.48
+  },
+  {
+    "text": "Haydar",
+    "type": "word",
+    "start": 20.56,
+    "end": 20.88
+  },
+  {
+    "text": "daha",
+    "type": "word",
+    "start": 20.96,
+    "end": 21.12
+  },
+  {
+    "text": "çok",
+    "type": "word",
+    "start": 21.2,
+    "end": 21.36
+  },
+  {
+    "text": "bağırıyor.",
+    "type": "word",
+    "start": 21.44,
+    "end": 22.08
+  },
+  {
+    "text": "Camlar",
+    "type": "word",
+    "start": 22.24,
+    "end": 22.64
+  },
+  {
+    "text": "titriyor,",
+    "type": "word",
+    "start": 22.72,
+    "end": 23.44
+  },
+  {
+    "text": "damdaki",
+    "type": "word",
+    "start": 23.56,
+    "end": 23.92
+  },
+  {
+    "text": "bütün",
+    "type": "word",
+    "start": 24,
+    "end": 24.32
+  },
+  {
+    "text": "kar",
+    "type": "word",
+    "start": 24.4,
+    "end": 24.64
+  },
+  {
+    "text": "muhtarın",
+    "type": "word",
+    "start": 24.8,
+    "end": 25.2
+  },
+  {
+    "text": "kafasına",
+    "type": "word",
+    "start": 25.28,
+    "end": 25.76
+  },
+  {
+    "text": "iniyor!",
+    "type": "word",
+    "start": 25.84,
+    "end": 26.44
+  },
+  {
+    "text": "Peki",
+    "type": "word",
+    "start": 26.72,
+    "end": 27.04
+  },
+  {
+    "text": "bu",
+    "type": "word",
+    "start": 27.2,
+    "end": 27.28
+  },
+  {
+    "text": "horozlar",
+    "type": "word",
+    "start": 27.36,
+    "end": 27.84
+  },
+  {
+    "text": "neden",
+    "type": "word",
+    "start": 27.92,
+    "end": 28.24
+  },
+  {
+    "text": "sağır",
+    "type": "word",
+    "start": 28.32,
+    "end": 28.56
+  },
+  {
+    "text": "olmuyor?",
+    "type": "word",
+    "start": 28.64,
+    "end": 29.32
+  },
+  {
+    "text": "Çünkü",
+    "type": "word",
+    "start": 29.6,
+    "end": 29.92
+  },
+  {
+    "text": "horoz",
+    "type": "word",
+    "start": 30.04,
+    "end": 30.24
+  },
+  {
+    "text": "gagasını",
+    "type": "word",
+    "start": 30.32,
+    "end": 30.8
+  },
+  {
+    "text": "sonuna",
+    "type": "word",
+    "start": 30.88,
+    "end": 31.2
+  },
+  {
+    "text": "kadar",
+    "type": "word",
+    "start": 31.28,
+    "end": 31.44
+  },
+  {
+    "text": "açınca,",
+    "type": "word",
+    "start": 31.52,
+    "end": 32.08
+  },
+  {
+    "text": "kulak",
+    "type": "word",
+    "start": 32.24,
+    "end": 32.48
+  },
+  {
+    "text": "kanalı",
+    "type": "word",
+    "start": 32.56,
+    "end": 32.84
+  },
+  {
+    "text": "kapanıyor.",
+    "type": "word",
+    "start": 32.88,
+    "end": 33.68
+  },
+  {
+    "text": "Yumuşak",
+    "type": "word",
+    "start": 33.92,
+    "end": 34.32
+  },
+  {
+    "text": "bir",
+    "type": "word",
+    "start": 34.36,
+    "end": 34.4
+  },
+  {
+    "text": "doku",
+    "type": "word",
+    "start": 34.48,
+    "end": 34.72
+  },
+  {
+    "text": "da",
+    "type": "word",
+    "start": 34.8,
+    "end": 34.88
+  },
+  {
+    "text": "kulak",
+    "type": "word",
+    "start": 35.04,
+    "end": 35.28
+  },
+  {
+    "text": "zarının",
+    "type": "word",
+    "start": 35.36,
+    "end": 35.68
+  },
+  {
+    "text": "yarısını",
+    "type": "word",
+    "start": 35.76,
+    "end": 36.16
+  },
+  {
+    "text": "örtüyor.",
+    "type": "word",
+    "start": 36.24,
+    "end": 36.72
+  },
+  {
+    "text": "Yani",
+    "type": "word",
+    "start": 37.12,
+    "end": 37.36
+  },
+  {
+    "text": "gagası",
+    "type": "word",
+    "start": 37.44,
+    "end": 37.84
+  },
+  {
+    "text": "bir",
+    "type": "word",
+    "start": 37.92,
+    "end": 38
+  },
+  {
+    "text": "kapı",
+    "type": "word",
+    "start": 38.08,
+    "end": 38.32
+  },
+  {
+    "text": "kolu",
+    "type": "word",
+    "start": 38.36,
+    "end": 38.56
+  },
+  {
+    "text": "gibi.",
+    "type": "word",
+    "start": 38.6,
+    "end": 39.08
+  },
+  {
+    "text": "Gaga",
+    "type": "word",
+    "start": 39.28,
+    "end": 39.52
+  },
+  {
+    "text": "açılıyor,",
+    "type": "word",
+    "start": 39.6,
+    "end": 40.16
+  },
+  {
+    "text": "kulak",
+    "type": "word",
+    "start": 40.32,
+    "end": 40.64
+  },
+  {
+    "text": "kapanıyor!",
+    "type": "word",
+    "start": 40.68,
+    "end": 41.6
+  },
+  {
+    "text": "Üstelik",
+    "type": "word",
+    "start": 41.68,
+    "end": 42.08
+  },
+  {
+    "text": "kuşlarda",
+    "type": "word",
+    "start": 42.16,
+    "end": 42.64
+  },
+  {
+    "text": "bozulan",
+    "type": "word",
+    "start": 42.72,
+    "end": 43.04
+  },
+  {
+    "text": "işitme",
+    "type": "word",
+    "start": 43.12,
+    "end": 43.44
+  },
+  {
+    "text": "hücreleri",
+    "type": "word",
+    "start": 43.52,
+    "end": 44
+  },
+  {
+    "text": "yeniden",
+    "type": "word",
+    "start": 44.08,
+    "end": 44.48
+  },
+  {
+    "text": "çıkıyor.",
+    "type": "word",
+    "start": 44.52,
+    "end": 45.12
+  },
+  {
+    "text": "Bizde",
+    "type": "word",
+    "start": 45.28,
+    "end": 45.52
+  },
+  {
+    "text": "ise",
+    "type": "word",
+    "start": 45.64,
+    "end": 45.76
+  },
+  {
+    "text": "çıkmıyor.",
+    "type": "word",
+    "start": 45.84,
+    "end": 46.56
+  },
+  {
+    "text": "O",
+    "type": "word",
+    "start": 46.8,
+    "end": 46.88
+  },
+  {
+    "text": "yüzden",
+    "type": "word",
+    "start": 46.92,
+    "end": 47.28
+  },
+  {
+    "text": "muhtar",
+    "type": "word",
+    "start": 47.36,
+    "end": 47.68
+  },
+  {
+    "text": "çareyi",
+    "type": "word",
+    "start": 47.76,
+    "end": 48.16
+  },
+  {
+    "text": "buluyor.",
+    "type": "word",
+    "start": 48.24,
+    "end": 48.8
+  },
+  {
+    "text": "Kafasına",
+    "type": "word",
+    "start": 48.96,
+    "end": 49.44
+  },
+  {
+    "text": "iki",
+    "type": "word",
+    "start": 49.52,
+    "end": 49.6
+  },
+  {
+    "text": "yastık",
+    "type": "word",
+    "start": 49.68,
+    "end": 50.08
+  },
+  {
+    "text": "bağlıyor,",
+    "type": "word",
+    "start": 50.16,
+    "end": 50.88
+  },
+  {
+    "text": "dama",
+    "type": "word",
+    "start": 50.96,
+    "end": 51.2
+  },
+  {
+    "text": "çıkıyor",
+    "type": "word",
+    "start": 51.28,
+    "end": 51.76
+  },
+  {
+    "text": "ve",
+    "type": "word",
+    "start": 51.92,
+    "end": 52.08
+  },
+  {
+    "text": "horozlarla",
+    "type": "word",
+    "start": 52.16,
+    "end": 52.8
+  },
+  {
+    "text": "birlikte",
+    "type": "word",
+    "start": 52.88,
+    "end": 53.2
+  },
+  {
+    "text": "ötüyor!",
+    "type": "word",
+    "start": 53.28,
+    "end": 53.92
+  }
+]
