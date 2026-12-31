@@ -1,0 +1,698 @@
+[
+  {
+    "text": "Soğan",
+    "type": "word",
+    "start": 0,
+    "end": 0.4
+  },
+  {
+    "text": "seni",
+    "type": "word",
+    "start": 0.48,
+    "end": 0.72
+  },
+  {
+    "text": "ağlatmak",
+    "type": "word",
+    "start": 0.8,
+    "end": 1.28
+  },
+  {
+    "text": "için",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.6
+  },
+  {
+    "text": "yüzüne",
+    "type": "word",
+    "start": 1.68,
+    "end": 2
+  },
+  {
+    "text": "tükürüyor!",
+    "type": "word",
+    "start": 2.08,
+    "end": 2.64
+  },
+  {
+    "text": "Hem",
+    "type": "word",
+    "start": 2.96,
+    "end": 3.12
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 3.16,
+    "end": 3.2
+  },
+  {
+    "text": "bıçaktan",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.76
+  },
+  {
+    "text": "hızlı.",
+    "type": "word",
+    "start": 3.8,
+    "end": 4.16
+  },
+  {
+    "text": "Meydanda",
+    "type": "word",
+    "start": 4.64,
+    "end": 5.12
+  },
+  {
+    "text": "büyük",
+    "type": "word",
+    "start": 5.2,
+    "end": 5.44
+  },
+  {
+    "text": "menemen",
+    "type": "word",
+    "start": 5.52,
+    "end": 5.84
+  },
+  {
+    "text": "yarışması",
+    "type": "word",
+    "start": 5.92,
+    "end": 6.4
+  },
+  {
+    "text": "var.",
+    "type": "word",
+    "start": 6.52,
+    "end": 6.84
+  },
+  {
+    "text": "Cafer",
+    "type": "word",
+    "start": 7.04,
+    "end": 7.36
+  },
+  {
+    "text": "Usta",
+    "type": "word",
+    "start": 7.44,
+    "end": 7.68
+  },
+  {
+    "text": "kör",
+    "type": "word",
+    "start": 7.84,
+    "end": 8
+  },
+  {
+    "text": "bıçağıyla",
+    "type": "word",
+    "start": 8.08,
+    "end": 8.56
+  },
+  {
+    "text": "soğana",
+    "type": "word",
+    "start": 8.64,
+    "end": 8.96
+  },
+  {
+    "text": "girişiyor",
+    "type": "word",
+    "start": 9,
+    "end": 9.44
+  },
+  {
+    "text": "ve",
+    "type": "word",
+    "start": 9.76,
+    "end": 9.84
+  },
+  {
+    "text": "anında",
+    "type": "word",
+    "start": 10,
+    "end": 10.48
+  },
+  {
+    "text": "gözleri",
+    "type": "word",
+    "start": 10.56,
+    "end": 10.96
+  },
+  {
+    "text": "yanıyor.",
+    "type": "word",
+    "start": 11.04,
+    "end": 11.56
+  },
+  {
+    "text": "İnat",
+    "type": "word",
+    "start": 11.76,
+    "end": 12
+  },
+  {
+    "text": "ediyor,",
+    "type": "word",
+    "start": 12.08,
+    "end": 12.64
+  },
+  {
+    "text": "daha",
+    "type": "word",
+    "start": 12.72,
+    "end": 12.88
+  },
+  {
+    "text": "hızlı",
+    "type": "word",
+    "start": 12.96,
+    "end": 13.2
+  },
+  {
+    "text": "vuruyor!",
+    "type": "word",
+    "start": 13.28,
+    "end": 13.68
+  },
+  {
+    "text": "Derken",
+    "type": "word",
+    "start": 14.08,
+    "end": 14.48
+  },
+  {
+    "text": "jüri",
+    "type": "word",
+    "start": 14.8,
+    "end": 15.04
+  },
+  {
+    "text": "ağlıyor.",
+    "type": "word",
+    "start": 15.12,
+    "end": 15.6
+  },
+  {
+    "text": "Seyirciler",
+    "type": "word",
+    "start": 15.92,
+    "end": 16.48
+  },
+  {
+    "text": "ağlıyor.",
+    "type": "word",
+    "start": 16.6,
+    "end": 16.96
+  },
+  {
+    "text": "Meydandaki",
+    "type": "word",
+    "start": 17.28,
+    "end": 17.92
+  },
+  {
+    "text": "heykel",
+    "type": "word",
+    "start": 18,
+    "end": 18.48
+  },
+  {
+    "text": "bile",
+    "type": "word",
+    "start": 18.52,
+    "end": 18.72
+  },
+  {
+    "text": "ağlıyor!",
+    "type": "word",
+    "start": 18.84,
+    "end": 19.28
+  },
+  {
+    "text": "Ama",
+    "type": "word",
+    "start": 19.68,
+    "end": 19.84
+  },
+  {
+    "text": "rakibi",
+    "type": "word",
+    "start": 19.92,
+    "end": 20.32
+  },
+  {
+    "text": "Feride",
+    "type": "word",
+    "start": 20.4,
+    "end": 20.72
+  },
+  {
+    "text": "Şef",
+    "type": "word",
+    "start": 20.8,
+    "end": 20.96
+  },
+  {
+    "text": "aynı",
+    "type": "word",
+    "start": 21.2,
+    "end": 21.44
+  },
+  {
+    "text": "soğanı",
+    "type": "word",
+    "start": 21.52,
+    "end": 21.8
+  },
+  {
+    "text": "kesiyor",
+    "type": "word",
+    "start": 21.84,
+    "end": 22.32
+  },
+  {
+    "text": "ve",
+    "type": "word",
+    "start": 22.56,
+    "end": 22.64
+  },
+  {
+    "text": "tek",
+    "type": "word",
+    "start": 22.8,
+    "end": 23.04
+  },
+  {
+    "text": "damla",
+    "type": "word",
+    "start": 23.16,
+    "end": 23.36
+  },
+  {
+    "text": "yaş",
+    "type": "word",
+    "start": 23.44,
+    "end": 23.6
+  },
+  {
+    "text": "dökmüyor!",
+    "type": "word",
+    "start": 23.68,
+    "end": 24.24
+  },
+  {
+    "text": "Peki",
+    "type": "word",
+    "start": 24.64,
+    "end": 24.88
+  },
+  {
+    "text": "bu",
+    "type": "word",
+    "start": 24.96,
+    "end": 25.04
+  },
+  {
+    "text": "nasıl",
+    "type": "word",
+    "start": 25.16,
+    "end": 25.36
+  },
+  {
+    "text": "oluyor?",
+    "type": "word",
+    "start": 25.44,
+    "end": 26.08
+  },
+  {
+    "text": "Soğanın",
+    "type": "word",
+    "start": 26.4,
+    "end": 26.8
+  },
+  {
+    "text": "derisi,",
+    "type": "word",
+    "start": 26.88,
+    "end": 27.48
+  },
+  {
+    "text": "ağzı",
+    "type": "word",
+    "start": 27.6,
+    "end": 27.88
+  },
+  {
+    "text": "kapalı",
+    "type": "word",
+    "start": 27.92,
+    "end": 28.24
+  },
+  {
+    "text": "ketçap",
+    "type": "word",
+    "start": 28.32,
+    "end": 28.72
+  },
+  {
+    "text": "paketi",
+    "type": "word",
+    "start": 28.8,
+    "end": 29.04
+  },
+  {
+    "text": "gibi.",
+    "type": "word",
+    "start": 29.12,
+    "end": 29.56
+  },
+  {
+    "text": "Kör",
+    "type": "word",
+    "start": 29.76,
+    "end": 30
+  },
+  {
+    "text": "bıçak",
+    "type": "word",
+    "start": 30.04,
+    "end": 30.32
+  },
+  {
+    "text": "onu",
+    "type": "word",
+    "start": 30.4,
+    "end": 30.56
+  },
+  {
+    "text": "kesmiyor,",
+    "type": "word",
+    "start": 30.64,
+    "end": 31.52
+  },
+  {
+    "text": "eziyor.",
+    "type": "word",
+    "start": 31.6,
+    "end": 32.16
+  },
+  {
+    "text": "İçeride",
+    "type": "word",
+    "start": 32.56,
+    "end": 32.96
+  },
+  {
+    "text": "basınç",
+    "type": "word",
+    "start": 33.04,
+    "end": 33.4
+  },
+  {
+    "text": "artıyor,",
+    "type": "word",
+    "start": 33.44,
+    "end": 34.16
+  },
+  {
+    "text": "deri",
+    "type": "word",
+    "start": 34.24,
+    "end": 34.48
+  },
+  {
+    "text": "yırtılıyor",
+    "type": "word",
+    "start": 34.52,
+    "end": 35.04
+  },
+  {
+    "text": "ve",
+    "type": "word",
+    "start": 35.28,
+    "end": 35.44
+  },
+  {
+    "text": "yüzlerce",
+    "type": "word",
+    "start": 35.52,
+    "end": 36.16
+  },
+  {
+    "text": "damla",
+    "type": "word",
+    "start": 36.28,
+    "end": 36.48
+  },
+  {
+    "text": "fışkırıyor!",
+    "type": "word",
+    "start": 36.52,
+    "end": 37.12
+  },
+  {
+    "text": "O",
+    "type": "word",
+    "start": 37.52,
+    "end": 37.6
+  },
+  {
+    "text": "damlalardan",
+    "type": "word",
+    "start": 37.68,
+    "end": 38.32
+  },
+  {
+    "text": "çıkan",
+    "type": "word",
+    "start": 38.4,
+    "end": 38.64
+  },
+  {
+    "text": "gaz",
+    "type": "word",
+    "start": 38.72,
+    "end": 38.96
+  },
+  {
+    "text": "gözüne",
+    "type": "word",
+    "start": 39.04,
+    "end": 39.36
+  },
+  {
+    "text": "değiyor.",
+    "type": "word",
+    "start": 39.44,
+    "end": 40.04
+  },
+  {
+    "text": "Gözün",
+    "type": "word",
+    "start": 40.24,
+    "end": 40.56
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 40.64,
+    "end": 40.72
+  },
+  {
+    "text": "onu",
+    "type": "word",
+    "start": 40.88,
+    "end": 41.04
+  },
+  {
+    "text": "yıkamak",
+    "type": "word",
+    "start": 41.08,
+    "end": 41.44
+  },
+  {
+    "text": "için",
+    "type": "word",
+    "start": 41.52,
+    "end": 41.68
+  },
+  {
+    "text": "ağlıyor.",
+    "type": "word",
+    "start": 41.76,
+    "end": 42.24
+  },
+  {
+    "text": "Keskin",
+    "type": "word",
+    "start": 42.72,
+    "end": 43.12
+  },
+  {
+    "text": "bıçak",
+    "type": "word",
+    "start": 43.16,
+    "end": 43.44
+  },
+  {
+    "text": "ise",
+    "type": "word",
+    "start": 43.52,
+    "end": 43.68
+  },
+  {
+    "text": "deriyi",
+    "type": "word",
+    "start": 43.84,
+    "end": 44.16
+  },
+  {
+    "text": "ezmeden,",
+    "type": "word",
+    "start": 44.24,
+    "end": 44.92
+  },
+  {
+    "text": "yavaşça",
+    "type": "word",
+    "start": 45.04,
+    "end": 45.52
+  },
+  {
+    "text": "açıyor.",
+    "type": "word",
+    "start": 45.6,
+    "end": 46.08
+  },
+  {
+    "text": "Cafer",
+    "type": "word",
+    "start": 46.48,
+    "end": 46.8
+  },
+  {
+    "text": "Usta",
+    "type": "word",
+    "start": 46.88,
+    "end": 47.12
+  },
+  {
+    "text": "bıçağını",
+    "type": "word",
+    "start": 47.2,
+    "end": 47.6
+  },
+  {
+    "text": "bileyliyor",
+    "type": "word",
+    "start": 47.68,
+    "end": 48.24
+  },
+  {
+    "text": "ve",
+    "type": "word",
+    "start": 48.48,
+    "end": 48.56
+  },
+  {
+    "text": "hiç",
+    "type": "word",
+    "start": 48.72,
+    "end": 48.96
+  },
+  {
+    "text": "ağlamadan",
+    "type": "word",
+    "start": 49.04,
+    "end": 49.6
+  },
+  {
+    "text": "kesiyor!",
+    "type": "word",
+    "start": 49.68,
+    "end": 50.16
+  },
+  {
+    "text": "Tam",
+    "type": "word",
+    "start": 50.64,
+    "end": 50.88
+  },
+  {
+    "text": "kupayı",
+    "type": "word",
+    "start": 50.96,
+    "end": 51.28
+  },
+  {
+    "text": "alacakken",
+    "type": "word",
+    "start": 51.32,
+    "end": 51.92
+  },
+  {
+    "text": "jüri",
+    "type": "word",
+    "start": 52.24,
+    "end": 52.48
+  },
+  {
+    "text": "kararını",
+    "type": "word",
+    "start": 52.56,
+    "end": 52.96
+  },
+  {
+    "text": "veriyor:",
+    "type": "word",
+    "start": 53.04,
+    "end": 53.84
+  },
+  {
+    "text": "Menemen",
+    "type": "word",
+    "start": 53.92,
+    "end": 54.4
+  },
+  {
+    "text": "soğansız",
+    "type": "word",
+    "start": 54.56,
+    "end": 55.04
+  },
+  {
+    "text": "olur!",
+    "type": "word",
+    "start": 55.12,
+    "end": 55.6
+  },
+  {
+    "text": "Ve",
+    "type": "word",
+    "start": 55.84,
+    "end": 56
+  },
+  {
+    "text": "usta",
+    "type": "word",
+    "start": 56.08,
+    "end": 56.48
+  },
+  {
+    "text": "yine",
+    "type": "word",
+    "start": 56.8,
+    "end": 57.04
+  },
+  {
+    "text": "ağlıyor.",
+    "type": "word",
+    "start": 57.12,
+    "end": 57.84
+  }
+]
